@@ -1,7 +1,7 @@
 
-#Fotogrametría en VR
+# Fotogrametría en VR
 
-##Figura
+## Figura
 
 Reality Scan Version: 2.2
 Medidas: 27 x 22 x 48 cm
