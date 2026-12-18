@@ -1,0 +1,106 @@
+# Visual Studio · archivos locales
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+
+# JetBrains Rider · configuración local
+/.idea/
+
+# Archivos de proyecto generados
+*.xcodeproj
+*.xcworkspace
+*.sln
+
+# Archivos objeto compilados
+*.slo
+*.lo
+*.o
+*.obj
+
+# Cabeceras precompiladas
+*.gch
+*.pch
+
+# Bibliotecas dinámicas compiladas
+*.so
+*.dylib
+*.dll
+
+# Módulos de Fortran
+*.mod
+
+# Bibliotecas estáticas compiladas
+*.lai
+*.la
+*.a
+*.lib
+
+# Ejecutables
+*.exe
+*.out
+*.app
+*.ipa
+
+# Arte fuente excluido por la plantilla original
+SourceArt/**/*.png
+SourceArt/**/*.tga
+
+# Binarios de Unreal y de los plugins
+Binaries/*
+Plugins/**/Binaries/*
+
+# Archivos de Build
+Build/*
+
+# Conservar las listas de exclusión de paquetes y los iconos
+!Build/*/
+Build/*/**
+!Build/*/PakBlacklist*.txt
+!Build/**/*.ico
+
+# Datos generados de mapas
+*_BuiltData.uasset
+
+# Archivos generados por Unreal Engine
+Saved/*
+Intermediate/*
+DerivedDataCache/*
+Plugins/**/Intermediate/*
+Plugins/**/DerivedDataCache/
+Plugins/**/Saved/
+
+# Instalación local de Meta XR Simulator
+/meta_xr_simulator_windows_*/
+
+# Archivos temporales del sistema
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Bibliotecas del SDK de Meta XR
+!/Plugins/MetaXR/Source/Thirdparty/**/Lib/**/*.dll
+!/Plugins/MetaXR/Source/Thirdparty/**/Lib/**/*.lib
+!/Plugins/MetaXR/Source/Thirdparty/**/Lib/**/*.so
+
+# Módulos precompilados del editor de Windows
+!/Plugins/MetaXR/Binaries/Win64/
+/Plugins/MetaXR/Binaries/Win64/*
+!/Plugins/MetaXR/Binaries/Win64/UnrealEditor-*.dll
+!/Plugins/MetaXR/Binaries/Win64/UnrealEditor.modules
+
+# Iluminación de los mapas
+!/Content/XRFramework/Levels/L_XRTemplate_BuiltData.uasset
+!/Content/XRFramework/Levels/L_XRTemplate_Lighting_BuiltData.uasset
+
+# Simulador portable que usa LanzarConSimulador.bat
+!/meta_xr_simulator_windows_81.0.0.865.254/
+!/meta_xr_simulator_windows_81.0.0.865.254/**
+
+# Bundle prescindible del simulador que falla al extraer el ZIP
+/meta_xr_simulator_windows_81.0.0.865.254/synthetic_env_server~/synth_env_server_Data/StreamingAssets/aa/StandaloneWindows64/c2c0aa65f26a51674ce02f79585b9c1a_unitybuiltinshaders_0f09904bcb93340edf4bdc7059b95abb.bundle
